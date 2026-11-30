@@ -1,12 +1,12 @@
 <!-- RETRO PIXEL HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:9e1b32,100:ff4655&height=200&section=header&text=Cesar%20S.%20Jondiz%20III&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BSCS-ML%20%7C%20Backend-Focused%20Builder%20%7C%20Aspiring%20Cloud%20Security%20Engineer&descAlignY=60&descSize=15&animation=fadeIn" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:9e1b32,100:ff4655&height=200&section=header&text=Cesar%20S.%20Jondiz%20III&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BSCS-ML%20%7C%20Full-Stack%20Builder%20%26%20CCNA%20Candidate%20%7C%20Network%20%26%20Cloud%20Security&descAlignY=60&descSize=15&animation=fadeIn" alt="Header Banner" />
 </div>
 
 <!-- RETRO ARCADE TYPING SUBHEADER -->
 <div align="center">
   <a href="https://github.com/itzthirdy">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=FF4655&center=true&vCenter=true&width=780&lines=PLAYER+1%3A+ITZTHIRDY+READY!;BACKEND+LOGIC+%2B+AI-ASSISTED+FULL-STACK;LEVELING+UP+IN+CLOUD+SECURITY%2C+GO+%26+TERRAFORM;MANILA%2C+PH+%7C+OPEN+TO+REMOTE+%26+RELOCATION" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=FF4655&center=true&vCenter=true&width=820&lines=PLAYER+1%3A+ITZTHIRDY+READY!;FULL-STACK+BUILDER+%2B+NETWORKING+%26+LINUX;GRINDING+CCNA+200-301+%7C+DAILY-DRIVING+FEDORA;MANILA%2C+PH+%7C+OPEN+TO+INTERNSHIPS+%26+REMOTE" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,17 +14,11 @@
 
 <!-- SOCIAL & CONTACT BADGES -->
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+  <a href="https://www.linkedin.com/in/cesarjondiziii/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://YOUR-PORTFOLIO-DOMAIN.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF4655?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:YOUR.EMAIL@gmail.com">
+  <a href="mailto:cjondziii@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://discord.com/users/YOUR-DISCORD-ID" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </div>
 
@@ -34,13 +28,11 @@
 
 <img align="right" width="220" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Retro Pixel Coding GIF" />
 
-* 🎓 **Class:** BS Computer Science (Major in Machine Learning) @ National University — Manila
-* 🛡️ **End-Game Quest:** **Cloud Security Engineer** — securing cloud infrastructure, hardening backend systems, and automating defenses
-* ⚙️ **Playstyle:** **Backend-First & IT Systems Thinker** — I focus on server logic, APIs, data flow, and troubleshooting, while pairing with **AI (Gemini)** to accelerate UI/frontend delivery and ship complete applications
-* 📍 **Spawn Point:** Manila, Philippines *(Open to Remote & Relocation)*
-* 💬 **Languages:**
-  * `English`    ██████████ 100%
-  * `Filipino` ██████████ 100%
+- 🎓 **Class:** 3rd-Year BS Computer Science (Machine Learning) @ National University — Manila *(Class of 2028)*
+- 🛡️ **End-Game Quest:** **Network & Cloud Security Engineering** — bridging software development, networking fundamentals, and Linux infrastructure
+- ⚙️ **Playstyle:** **Hybrid Builder & IT Troubleshooter** — I build full-stack web apps (TypeScript, Next.js, Bun, Express) while getting hands-on with **Cisco networking**, **Fedora Linux**, and **PC hardware/RJ45 cabling**
+- 📍 **Spawn Point:** Metro Manila, Philippines *(Open to IT/Security Internships, Remote & Relocation)*
+- 💬 **Languages:** English & Filipino *(Fluent)*
 
 <br clear="right"/>
 
@@ -48,59 +40,65 @@
 
 ### ⚔️ CURRENT QUESTS (`NOW`)
 
-- 🔐 **Grinding Cybersecurity & Cloud Security:** Building a strong foundation in Linux hardening, TCP/IP networking, IAM (Identity & Access Management), API security, and cloud architecture.
-- 🛠️ **Infrastructure & Security Tooling:** Leveling up in **Python**, **Go**, and **Terraform** to automate infrastructure deployment and security checks.
-- 📱 **Mobile Side-Quest:** Experimenting with beginner-friendly mobile apps to understand mobile-to-backend communication.
-- 🧠 **ML Academic Research:** Researching machine learning concepts for university coursework and exploring how ML intersects with threat detection.
+- 🌐 **Cisco CCNA (200-301 v2.0) — *In Progress*:** Grinding routing, switching, subnetting, VLANs, and Packet Tracer labs via Jeremy's IT Lab + Anki flashcards.
+- 🐧 **Daily-Driving Fedora Linux:** Building muscle memory in the Linux terminal, Bash fundamentals, Git workflows, and Python scripting.
+- 🖥️ **2027 Homelab Blueprint:** Designing a self-hosted Linux & security lab (**Proxmox VE**, **OPNsense/pfSense**, **Docker**, and **Wazuh SIEM**) to document live architectures and troubleshooting write-ups on GitHub.
+- 🧠 **BSCS-ML Coursework:** Exploring how machine learning intersects with network telemetry and anomaly detection.
 
 ---
 
 ### 🎒 INVENTORY & TECH STACK
 
-#### ⚙️ Backend & Core Tools (Primary Comfort Zone)
+#### ⚙️ Full-Stack & Backend (Built & Shipped)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Convex](https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-#### 🖥️ Full-Stack / AI-Assisted Layer
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/AI_Co--Pilot-Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-#### 🎯 Skill Tree Unlockables (Cloud Security Engineer Roadmap)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_Security-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+#### 🌐 Networking, Linux & Systems (Active Grind & Hands-On)
+![Fedora Linux](https://img.shields.io/badge/Fedora_Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash_CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(Fundamentals)-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 <details>
-<summary><b>🗺️ Click to Expand: Cloud Security Engineer Skill Roadmap</b></summary>
+<summary><b>🗺️ Click to Expand: 2026–2028 Network & Cloud Security Skill Tree</b></summary>
 <br/>
 
-| Stage | Domain | Concrete Milestones to Ship on GitHub |
+| Phase | Domain | Target Milestones |
 | :--- | :--- | :--- |
-| **Stage 1** | **OS, Networking & Backend Security** | Linux permissions/SSH hardening, TCP/IP & DNS fundamentals, securing REST APIs (JWT/OAuth, rate limiting, input validation) |
-| **Stage 2** | **Cloud & Infrastructure as Code** | AWS/GCP core networking (VPC, Security Groups), IAM Least-Privilege policies, writing reusable **Terraform** modules |
-| **Stage 3** | **Containers & DevSecOps** | Hardening **Docker** images, Kubernetes RBAC basics, automated vulnerability/secret scanning in GitHub Actions |
-| **Stage 4** | **Security Automation & Tooling** | Building fast CLI network/port scanners, log analyzers, and cloud misconfiguration checkers in **Go** and **Python** |
+| **Phase 1 (Now)** | **Networking & Linux Foundations** | Pass **Cisco CCNA 200-301 v2.0**, strengthen Fedora CLI/Bash habits, and write Python networking/automation scripts |
+| **Phase 2 (2027)** | **Linux & Security Homelab** | Deploy **Proxmox VE**, virtualized **OPNsense/pfSense** firewall + VLANs, containerized apps (**Docker/Podman**), and **Wazuh SIEM** alerting |
+| **Phase 3 (2028)** | **Cloud Core & Enterprise OJT** | Master **AWS** core services (VPC, IAM, EC2, S3), complete a **Cybersecurity / NOC / Infrastructure Internship**, and align CS thesis with security/ML |
+| **Phase 4 (Post-Grad)** | **Cloud Security & Automation** | **CompTIA Security+** & **AWS Solutions Architect**, Infrastructure as Code (**Terraform** / **Ansible**), and security tooling in **Python / Go** |
 
 </details>
 
 ---
 
-### 🏆 FEATURED QUEST: PERSONAL TRACKER
+### 🏆 FEATURED QUESTS
 
+#### 1. TrackMe — AI-Powered Personal Productivity & Coaching Platform
 <a href="https://github.com/itzthirdy/Personal_Tracker">
-  <img src="https://img.shields.io/badge/View_Repository-Personal__Tracker-FF4655?style=for-the-badge&logo=github&logoColor=white" alt="Personal Tracker Repo" />
+  <img src="https://img.shields.io/badge/View_Repository-TrackMe-FF4655?style=for-the-badge&logo=github&logoColor=white" alt="TrackMe Repo" />
 </a>
 
-> **The Lore:** My first end-to-end personal web application—built from scratch by researching system design, debugging real roadblocks, and pairing with **Gemini AI** to bridge the frontend while I focused on backend structure and logic.
-> * **What it does:** A full-stack personal tracking platform for organizing daily routines, habits, finances, and workouts in one system.
-> * **Tech Stack:** TypeScript, Node.js, Express, Next.js, and AI-assisted development workflows.
-> * **Key Takeaway:** Proved I can take a blank repository to a working multi-module application—and taught me how to direct AI tools without losing control of backend architecture.
+> **The Lore:** My flagship end-to-end web application—a retro Hi-Bit HUD platform built to track daily routines, habits, calendar events, personal finances, and workouts/macros in one place.
+> * **Architecture & Stack:** **Next.js 16** (App Router, Turbopack), **React 19**, **TypeScript**, **Tailwind CSS v4** (custom pixel primitives + shadcn/ui), **Bun**, **Express 5**, and **MongoDB Atlas (Mongoose)** with an automatic in-memory database fallback for zero-setup dev & testing.
+> * **Security & AI Engineering:** Implemented **JWT authentication** and integrated the **Google Gemini API** with `AiUsageLog` cost telemetry, a spend kill-switch, and deterministic fallbacks for safe-to-spend budgeting and workout/macro coaching.
+
+#### 2. Computer Shop LAN Architecture *(Cisco Packet Tracer)*
+> **The Lore:** Designed and configured a complete small-business network topology from scratch—connecting a router, dedicated server, and 6 client workstations.
+> * **What was configured:** IP addressing schemes, **VLAN** segmentation, **DHCP** pools, **static routing**, and core **DNS / HTTP** server services to validate end-to-end client-server communication.
 
 ---
 
@@ -108,10 +106,11 @@
 
 <img align="right" width="160" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Retro Pixel Arcade GIF" />
 
-* 🎮 **Gaming:** Tactical shooters & story-driven games
-* 🏐 **Volleyball:** Court sessions & casual matches
-* 🚴 **Cycling:** Road rides & endurance runs
-* 🎧 **Music:** Background tracks while debugging backend APIs
+- 🖥️ **PC Building & Tinkering:** Custom desktop builds, laptop/PC upgrades, thermal maintenance, and troubleshooting for friends
+- 🎮 **Gaming:** Tactical shooters & story-driven games
+- 🏐 **Volleyball:** Court sessions & casual matches
+- 🚴 **Cycling:** Road rides & endurance runs
+- 🎧 **Music:** Background tracks while debugging APIs and Packet Tracer topologies
 
 <br clear="right"/>
 
