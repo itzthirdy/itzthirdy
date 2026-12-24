@@ -3,47 +3,45 @@
 # Cesar S. Jondiz III
 
 <p>
-  <code>Cybersecurity &amp; Cloud Learner</code> &nbsp;·&nbsp; <code>Networking</code> &nbsp;·&nbsp; <code>AI-Assisted Builder</code> &nbsp;·&nbsp; <code>BSCS — Machine Learning</code>
+  <code>Cybersecurity &amp; Cloud Security</code> &nbsp;·&nbsp; <code>AI in Security</code> &nbsp;·&nbsp; <code>AI &amp; Automations</code> &nbsp;·&nbsp; <code>BSCS (Machine Learning)</code>
 </p>
 
 <p>
-  3rd Year @ National University — Manila &nbsp;·&nbsp; Expected July 2028
+  3rd Year @ National University – Manila &nbsp;·&nbsp; Expected May 2028 &nbsp;·&nbsp; Mandaluyong, Metro Manila, Philippines
 </p>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1500&color=7C8590&center=true&vCenter=true&repeat=true&width=580&height=28&lines=mostly+vibecoded.+always+honest.+still+learning.;aiming+for+networking%2C+cloud+%26+cybersecurity;curious+about+AI+in+cloud+%26+cyber+defense" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1500&color=7C8590&center=true&vCenter=true&repeat=true&width=600&height=28&lines=cybersecurity+%26+cloud+security+portfolio;AI+in+security+%E2%80%94+AI+SecOps+%26+cloud+AI+defense;AI+workflow+automations+%26+Linux+homelab+foundations" alt="Typing SVG" />
 
 </div>
 
 ---
 
-Hi! I'm Cesar, a BSCS (Machine Learning) student who is upfront about one thing: **I'm not a traditional, write-every-line-from-scratch programmer.** Most of the code in my projects is built with AI — a lot of it **vibecoded**, and some of it more carefully **prompt-engineered** around system structure, databases, and security controls. I think being honest about how I build matters, and steering AI tools to plan, debug, test, and actually ship working apps has still added a ton to my hands-on experience.
+Third-year BS Computer Science (Machine Learning) student focusing on **Cybersecurity** and **Cloud Security**, with **AI in Security** (`AI SecOps` and `Securing Cloud AI`) as a core focus and **AI &amp; Automations** as a secondary track. Alongside building application and database security controls, I am strengthening core **Linux and networking fundamentals** (TCP/IP, subnetting, VLANs, routing, and server administration) to understand how modern cloud infrastructure behaves under the hood. Baseline hands-on experience includes an **80-hour** municipal PII records immersion and **6+** freelance Windows/Fedora Linux systems troubleshooting engagements.
 
-Where I really want to go deeper is the infrastructure and defense side of tech: **cybersecurity, cloud, cloud security, networking, network engineering, network security, and AI in cybersecurity / cloud security**. Right now I'm focused on building strong fundamentals first — starting with Cisco CCNA, Linux CLI, and my bare-metal homelab — so I understand what's actually happening under the hood, not just what gets generated.
+**How I build (transparent AI-assisted workflow):** I use AI tools (**ChatGPT**, **Google Gemini**, and **Claude**) transparently for code generation and rapid workflow prototyping — I do not hand-code every line of boilerplate from scratch. My ownership centers on **system architecture, threat boundaries, access-control policies, prompt engineering, automated testing, and hands-on Linux lab builds** so every control I ship is verified and interview-defensible.
 
 ---
 
-## Things I've built
+## Security, Cloud Security &amp; AI Automation Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Homelab (`homelab1`) &amp; Packet Tracer LAN
-*Active Lab · Bare-Metal Linux &amp; Networking*
+### [Sole Purpose (`CTINASSL_Activity`)](https://github.com/itzthirdy/CTINASSL_Activity)
+*Public Repo · Application Security &amp; Information Assurance*
 
-The most hands-on way for me to learn networking and server administration is to break real hardware and fix it myself.
+Full-stack storefront coursework engineered with defense-in-depth web and database security controls.
 
-**What I've done:** Diagnosed and rebuilt a decommissioned HP Compaq Elite desktop (isolated faulty DDR3 sticks down to `14 GB` stable, worked around HP `515` BIOS quirks), installed Ubuntu Server `26.04.1 LTS` with LVM and SSH, and routed internet to it via Fedora NetworkManager NAT/DHCP sharing. On the simulated side, built a Cisco Packet Tracer shop LAN with VLANs, DHCP pools, static routing, and DNS/HTTP.
+**Key controls:** 6-collection ObjectId-linked Mongoose schema (`users`, `products`, `baskets`, `reviews`, `orders`, `audit_logs`) with an IA audit trail, `helmet` security headers (`CORP: cross-origin`), tiered rate limiters (`25 req/15m` auth, `300 req/15m` API), recursive in-place NoSQL sanitization (`sanitizeMongoPayload` stripping `$` and `.` keys), `HttpOnly` JWT cookies with RBAC (`customer`/`admin`), and strict `multer` upload validation (`.avif`/`.png`/`.jpg`/`.jpeg`/`.webp`, `8 MB` cap, randomized filenames).
 
-**Next:** Virtualizing it into **Proxmox VE + OPNsense + Docker + Wazuh SIEM** and documenting it publicly.
-
-<img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-<img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/LVM_%26_SSH-333333?style=flat-square" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Helmet_%26_RBAC-4A5568?style=flat-square" />
+<img src="https://img.shields.io/badge/Audit_Logs-2C3E50?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -51,171 +49,164 @@ The most hands-on way for me to learn networking and server administration is to
 ### [Hardened Auth API *(WIP)*](https://github.com/itzthirdy/hardened_auth_api)
 *Public Repo · Security-First FastAPI Starter*
 
-An early sandbox project where I'm practicing backend hardening patterns and security defaults with Python instead of just building features.
+Sandbox API focused on secure-by-default Python backend hardening rather than feature-first scaffolding.
 
-**What's in it so far:** A FastAPI setup wired with `slowapi` rate limiting on `/health`, strict HTTP security response headers (`HSTS`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Cache-Control: no-store`), environment-gated docs, and dependencies ready for Argon2 password hashing (`pwdlib`), `PyJWT`, SQLAlchemy, and `pytest` security tests.
-
-*Still a work in progress — building it step by step as I learn auth and API security properly.*
+**Implemented so far:** `slowapi` rate limiting (`30/min` on `/health`), strict HTTP security response headers (`HSTS`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Cache-Control: no-store`), environment-gated OpenAPI docs (disabled outside `development`, ReDoc disabled), and fail-fast `pydantic-settings` secret configuration. Dependencies are ready for Argon2 hashing (`pwdlib`), `PyJWT`, SQLAlchemy, and `pytest`/`httpx` security tests.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Argon2-2C3E50?style=flat-square" />
-<img src="https://img.shields.io/badge/PyJWT-000000?style=flat-square" />
 <img src="https://img.shields.io/badge/HTTP_Headers-4A5568?style=flat-square" />
+<img src="https://img.shields.io/badge/Rate_Limiting-2C3E50?style=flat-square" />
+<img src="https://img.shields.io/badge/Argon2_%2F_PyJWT-000000?style=flat-square" />
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [Sole Purpose (`CTINASSL_Activity`)](https://github.com/itzthirdy/CTINASSL_Activity)
-*Public Repo · Information Assurance &amp; Security*
-
-A full-stack sneaker storefront built with AI assistance for coursework, with a heavier focus on how web security controls fit together.
-
-**What it has:** A 6-collection Mongoose schema (`users`, `products`, `baskets`, `reviews`, `orders`, `audit_logs`) protected by `helmet`, rate limiters, recursive in-place NoSQL payload sanitization, and `HttpOnly` JWT cookies — plus a `<canvas>` 3D hero and 4-border BFS cutout.
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Helmet_%26_JWT-4A5568?style=flat-square" />
-
-</td>
 <td width="50%" valign="top">
 
 ### Financial Tracking (`FARS &amp; Party PWA`)
-*Private Repo · AI-Assisted Build &amp; Supabase RLS*
+*Private Project · Cloud DB Isolation &amp; AI OCR Automation*
 
-A personal payday-splitting and Splitwise-style group finance app — mostly built through prompt engineering and iterative AI workflows, then tightened around data rules and sync behavior.
+Offline-first personal and group finance platform combining strict database tenant isolation with AI document extraction.
 
-**What I focused on:** Offline-first React 19 + Dexie.js sync against 8 Supabase PostgreSQL RLS migrations (`SECURITY DEFINER` helpers, server triggers), integer-cent debt simplification, a zero-`eval` AST calculator, Gemini receipt OCR, and `34` automated tests (`Vitest`/`RTL` + `tsx --test`).
+**Key controls:** **8 Supabase PostgreSQL Row-Level Security (RLS) migrations** with `SECURITY DEFINER` helpers and server-side `set_updated_at()` triggers separating owner vs. collaborator write access, Express 5 Bearer JWT gateway with RBAC and schema validation, integer-cent debt math, a zero-`eval` AST calculator, and **Google Gemini multimodal receipt OCR** verified across **34 automated tests** (`28` UI + `6` backend).
 
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
 <img src="https://img.shields.io/badge/Supabase_RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Roadmap OS
-*Local Build · Personal CCNA &amp; Career Study App*
-
-I vibecoded my own `roadmap.sh`-style skill tree to keep my networking and cloud security studies structured instead of jumping between random tutorials.
-
-**What's inside:** React 19 + Convex (`15` tables) tracking all `34/34` Cisco CCNA 200-301 v2.0 objectives, `224` SM-2 spaced-repetition flashcards, and `6` graded Cisco IOS CLI labs &amp; exam simulations (`15/15` tests).
-
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Convex-EE342F?style=flat-square" />
-<img src="https://img.shields.io/badge/CCNA_200--301-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
 
 </td>
 <td width="50%" valign="top">
 
-### [Unsupervised ML Pipeline](https://github.com/itzthirdy/Advanced_Machine_Learning)
-*Public Repo · Advanced Machine Learning*
+### TrackMe &amp; HandMeDown
+*Private Projects · Cloud IAM, Tokens &amp; AI Cost Governance*
 
-Customer segmentation notebook on `9,994` order rows — useful practice for understanding data preprocessing, feature scaling, and anomaly-friendly ML basics.
+Two cloud-backed platforms exploring identity hardening, token lifecycle controls, and AI API safeguards.
 
-**Pipeline:** RFM, cyclical month (`sin`/`cos`), state-frequency, and shipping-speed features cleaned with `np.log1p`, scaled with `StandardScaler`, correlation-pruned (`> 0.8`), compressed via PCA (`80%` variance), and clustered with K-Means.
+**Key controls:**
+- **TrackMe (`v1` → `2.0`):** JWT `tokenVersion` revocation, scoped read-only admin impersonation, **`AiUsageLog` token/cost telemetry with an automated spend kill-switch and deterministic fallbacks**, and offline-first Supabase sync reconciliation (`31` `bun test` + `5` `node --test` suites).
+- **HandMeDown:** Layered FastAPI backend with multi-algorithm JWT verification (`HS256` + cached `ES256`/`RS256` JWKS) and symmetric PostgreSQL constraints preventing duplicate relationships.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT_%2F_JWKS-4A5568?style=flat-square" />
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Safeguards-6B46C1?style=flat-square" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### TrackMe (`v1` → `2.0` Life-OS)
-*Private Repos · AI-Assisted Full-Stack &amp; Offline Sync*
+### Bare-Metal Homelab (`homelab1`) &amp; Networking Labs
+*Active Lab · Linux Systems &amp; Infrastructure Fundamentals*
 
-A productivity app I iterated on through AI-assisted builds — evolving from Next.js 16 + Express 5 + MongoDB (JWT `tokenVersion` revocation, scoped read-only admin impersonation, `AiUsageLog` spend kill-switch, `31` `bun test` specs) into an offline-first Dexie.js + Supabase iOS PWA (`5` `node --test` suites).
+Hands-on server administration and core networking practice to ground cloud security concepts in real hardware.
 
-<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Dexie.js-4A5568?style=flat-square" />
+**What I've done:** Rebuilt a decommissioned HP Compaq Elite tower (isolated 2 faulty DDR3 sticks down to `14 GB` stable RAM, documented HP BIOS `515` fan-sensor quirks), installed headless **Ubuntu Server `26.04.1 LTS`** with LVM (`97.87 GB` root) and `openssh-server`, and routed internet via Fedora NetworkManager NAT/DHCP sharing. Built a Cisco Packet Tracer LAN (`1` router, `1` server, `6` clients) with VLANs, DHCP pools/exclusions, static routing, and DNS/HTTP.
+
+**Next (Phase 2):** Docker + **Wazuh SIEM/EDR** + **OPNsense** + `n8n` AI alert-triage lab.
+
+<img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+<img src="https://img.shields.io/badge/Fedora_Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
+<img src="https://img.shields.io/badge/SSH_%2F_LVM-333333?style=flat-square" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
 
 </td>
 <td width="50%" valign="top">
 
-### More
+### Forensics Coursework &amp; Encrypted Storage
+*University Coursework &amp; Local Security Architecture*
 
-- **HandMeDown** *(Private)* — Campus marketplace built with FastAPI, React 19, and Supabase Realtime (`HS256` + cached `ES256`/`RS256` JWKS auth).
-- **JP–EN Live Voice Translator** *(Local)* — C# Win11 WASAPI Process Loopback + CPU-only ONNX `whisper-small` &amp; `nllb-200` (`0 MB` VRAM) with a Steam overlay HUD.
-- **Clan Rust+ Bot &amp; Stream Deck** *(Local)* — Fastify + WebSocket IPC bridge with AES-256-GCM encrypted `node:sqlite` storage and rate limiting.
-- **Android Studio Labs** — [`CTAPDEVL_Activity`](https://github.com/itzthirdy/CTAPDEVL_Activity) (Java `11` + XML coursework &amp; Logcat debugging).
-- **Kitchen Rush** *(Private)* — Co-developed Luau/Rojo + Blender 3D Roblox game (`56/56` tests).
+Focused labs covering binary inspection discipline and local credential encryption.
+
+- **CTINASSL Crypto &amp; Steganography Lab *(Coursework Prep)*:** Isolated forensic analysis toolkit (`CyberChef`, `dCode`, `BinText`, `StegDetect`) enforcing magic-byte file-signature checks (`PNG` vs `JPEG`) before analysis rather than trusting file extensions.
+- **Encrypted Local Credential Store *(Local Architecture)*:** Versioned **`AES-256-GCM`** encrypted `node:sqlite` secrets storage paired with a weighted FIFO `TokenBucketRateLimiter` over localhost WebSocket IPC.
+
+<img src="https://img.shields.io/badge/AES--256--GCM-2C3E50?style=flat-square" />
+<img src="https://img.shields.io/badge/CyberChef-4A5568?style=flat-square" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Magic_Bytes-333333?style=flat-square" />
 
 </td>
 </tr>
 </table>
 
-<sub>Everything above was built honestly with varying mixes of AI-assisted coding, prompt engineering, debugging, testing, and hands-on lab work.</sub>
+<sub>Everything listed above accurately reflects verified public repos, private builds, and active labs. Non-security exploratory projects are intentionally omitted here to keep this portfolio focused.</sub>
 
 ---
 
-## What I'm learning &amp; aiming for
+## AI in Security &amp; Automations
 
-My goal is to transition from *"building apps with AI"* to genuinely understanding and securing **networks, cloud infrastructure, and AI-powered systems**.
-
-- **Networking &amp; Network Security** — Currently studying **Cisco CCNA (200-301 v2.0)** (Jeremy's IT Lab + Anki + Packet Tracer) and building daily **Fedora Linux CLI** habits.
-- **Homelab &amp; Defensive Ops** — Planning to expand `homelab1` into **Proxmox VE + OPNsense/pfSense + Docker + Wazuh SIEM** and document every lab publicly on GitHub.
-- **Cloud &amp; Cloud Security** — Moving into **AWS** fundamentals (VPC, IAM, EC2, S3) and cloud security architecture, then **CompTIA Security+** and **AWS Solutions Architect – Associate**.
-- **AI in Security / Cloud Security** — Exploring how AI fits into security workflows (log triage, threat detection, automation, and securing AI apps/pipelines themselves).
-- **Target roles (2028 OJT / Internships):** Cybersecurity, Network Operations (NOC), Network Engineering, or Cloud Engineering *(Metro Manila · open to remote &amp; relocation)*.
+| Focus Area | Priority | What It Solves | Current Proof &amp; 2027 Lab Plan |
+| :--- | :--- | :--- | :--- |
+| **AI *for* Security (`AI SecOps / SOAR`)** | **Primary Edge** | Automating SIEM alert triage, log summarization, and MITRE ATT&amp;CK enrichment to reduce analyst fatigue. | *Planned (Phase 2):* `homelab1` pipeline — **Wazuh Alert → `n8n` Webhook → Gemini / Claude** triage &amp; containment brief → **Discord Triage Card**. |
+| **Security *for* AI (`Cloud AI / LLM Security`)** | **Primary Edge** | Hardening LLM apps and cloud AI APIs against prompt injection, data leaks, excessive agency, and quota/cost abuse. | *Built:* `AiUsageLog` spend kill-switch &amp; schema validation. *Studying:* **OWASP Top 10 for LLMs**, Lakera Gandalf, PortSwigger Academy, and AWS IAM/CloudTrail. |
+| **AI &amp; Workflow Automations** | **Secondary Focus** | Connecting LLM APIs and structured workflows to automate repetitive extraction, validation, and reporting cleanly. | *Built:* **Google Gemini API** multimodal receipt OCR, deterministic fallbacks, and verified prompt-engineered pipelines (`ChatGPT`, `Gemini`, `Claude`). |
 
 ---
 
-## Tools I work with (and what's next)
+## 2027–2028 Security &amp; AI Roadmap
+
+Networking and general cloud are treated strictly as **supporting infrastructure fundamentals** for Cybersecurity, Cloud Security, and AI in Security. No certification below is claimed as earned until verified.
+
+| Phase | Timeline | Focus &amp; Milestones |
+| :--- | :--- | :--- |
+| **Phase 1** | Jan – Mar 2027 | Free verifiable security fundamentals badges (Cisco NetAcad *Intro to Cybersecurity* &amp; *Endpoint Security*, Fortinet *NSE 1 &amp; 2*, Qualys *VMDR*) + ongoing **core networking fundamentals** (TCP/IP, subnetting/CIDR, DNS, HTTP/TLS, VLANs, routing). |
+| **Phase 2** | Apr – Aug 2027 | Expand `homelab1` with **Docker + Wazuh SIEM/EDR + OPNsense** + **Portfolio #1: `n8n` AI SecOps Alert-Triage Lab** + OWASP Top 10 for LLMs / Lakera Gandalf / PortSwigger Web Security Academy + optional **Microsoft SC-900**. |
+| **Phase 3** | Sep 2027 – Jan 2028 | **CompTIA Security+ (`SY0-701`)** + **AWS Security Core** labs (IAM least-privilege, VPC Security Groups/NACLs, CloudTrail, GuardDuty, S3 policies, KMS) + **Portfolio #2: Hardened Cloud AI / AppSec Deployment** + **Security OJT hunt**. |
+| **Phase 4** | Feb – May 2028 | Security OJT execution, public incident/architecture write-ups, **May 2028 graduation** → remote junior Cybersecurity / Cloud Security launch. |
+
+---
+
+## Verified Technical Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Fedora_Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSH_%2F_LVM-333333?style=flat-square" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase_RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT_%2F_Argon2-4A5568?style=flat-square" />
+  <img src="https://img.shields.io/badge/PostgreSQL_RLS-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT_%2F_JWKS-4A5568?style=flat-square" />
+  <img src="https://img.shields.io/badge/HttpOnly_Cookies-2C3E50?style=flat-square" />
+  <img src="https://img.shields.io/badge/RBAC-2C3E50?style=flat-square" />
+  <img src="https://img.shields.io/badge/Helmet-4A5568?style=flat-square" />
   <img src="https://img.shields.io/badge/AES--256--GCM-2C3E50?style=flat-square" />
+  <img src="https://img.shields.io/badge/Rate_Limiting-4A5568?style=flat-square" />
+  <img src="https://img.shields.io/badge/Audit_Logging-333333?style=flat-square" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-6B46C1?style=flat-square" />
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6B46C1?style=flat-square" />
+  <img src="https://img.shields.io/badge/ChatGPT_%2F_Gemini_%2F_Claude-6B46C1?style=flat-square" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+  <img src="https://img.shields.io/badge/bun_test-000000?style=flat-square&logo=bun&logoColor=white" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fedora_Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/SSH_%2F_LVM-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/TCP%2FIP_%26_VLANs-1BA0D7?style=flat-square" />
+  <img src="https://img.shields.io/badge/CyberChef-4A5568?style=flat-square" />
 </p>
 
-<sub><b>Actively studying / next on the roadmap:</b> Cisco CCNA (200-301 v2.0) · Proxmox VE · OPNsense · Docker · Wazuh SIEM · AWS Cloud &amp; Cloud Security · CompTIA Security+ · Network Security · AI in Cybersecurity · Terraform / Ansible</sub>
+<sub><b>Next on the 2027–2028 study roadmap (planned / not yet earned or deployed):</b> Wazuh SIEM · OPNsense · Docker · n8n · OWASP LLM Top 10 · AWS Security (IAM, VPC, CloudTrail, GuardDuty, S3, KMS) · Microsoft SC-900 · CompTIA Security+ (SY0-701)</sub>
 
 ---
 
-## Contact
+## Contact &amp; Opportunities
 
 <p>
   <a href="https://www.linkedin.com/in/cesarjondiziii/">
@@ -227,10 +218,11 @@ My goal is to transition from *"building apps with AI"* to genuinely understandi
   </a>
 </p>
 
-Open to internships, OJT, collaborations, study groups, and advice from anyone working in cybersecurity, cloud security, or networking. Feel free to reach out.
+- **Primary target roles (2027–2028 OJT &amp; May 2028 grad):** Cybersecurity / SOC Analyst Intern, Cloud Security Intern, Application Security (AppSec) Intern, Security Automation (`AI SecOps`) Intern, or IT Security &amp; GRC Intern *(remote or hybrid — Metro Manila)*.
+- **Secondary interest:** AI &amp; workflow automation projects and collaborations.
 
 ---
 
 <div align="center">
-  <sub><i>"I'd rather be honest about how I build — and keep learning how everything works under the hood."</i></sub>
+  <sub><i>Transparent about how I build — focused on securing systems, cloud infrastructure, and AI workflows.</i></sub>
 </div>
